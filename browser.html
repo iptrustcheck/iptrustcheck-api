@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>My IP</title>
+<p>Your IP: <b id="ip">…</b> <span id="where"></span></p>
+<script>
+fetch("https://iptrustcheck.com/json")
+  .then(function (r) { return r.json(); })
+  .then(function (d) {
+    document.getElementById("ip").textContent = d.ip;
+    document.getElementById("where").textContent = d.country ? "(" + d.city + ", " + d.country + ")" : "";
+  });
+</script>
+<p><small>IP data by <a href="https://iptrustcheck.com/">IP Trust Check</a> and <a href="https://db-ip.com">DB-IP</a></small></p>
