@@ -35,7 +35,7 @@ ip = requests.get("https://iptrustcheck.com/json/8.8.8.8", timeout=10).json()
 print(ip["country"], ip["org"], ip["type"])
 ```
 
-More in the [examples](examples/) folder.
+More examples: [curl.sh](curl.sh) · [node.mjs](node.mjs) · [python.py](python.py) · [php.php](php.php) · [browser.html](browser.html)
 
 ## Example answer
 
